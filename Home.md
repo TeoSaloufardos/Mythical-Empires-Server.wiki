@@ -6,7 +6,7 @@
 
 -= **Κατηγορίες** =-
 
-1. Claim System (Kingdoms)
+1. [Claim System (Kingdoms)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Claim-System-(Kingdoms))
 2. Skills
 3. Dungeons
 4. Pets
