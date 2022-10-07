@@ -10,7 +10,7 @@
 2. [Dungeons](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeons)
 3. [Skills](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skills)
 4. [Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
-5. Auction House
+5. [Auction House](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Auction-House)
 6. Shop
 7. Jobs
 8. PvP Arena
