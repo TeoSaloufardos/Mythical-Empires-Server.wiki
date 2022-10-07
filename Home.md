@@ -14,7 +14,7 @@
 6. [Shop](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Shop)
 7. [Jobs](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Jobs)
 8. [PvP Arena](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/PvP-Arena)
-9. Custom Enchants
+9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
 10. Λειτουργίες του Server (Lag Reducer etc)
 11. Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)
 12. Help (Tickets etc)
