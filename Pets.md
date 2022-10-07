@@ -1,0 +1,26 @@
+**Pets**
+
+Τα Pets είναι οι προσωπικοί σου φίλοι όπου σε ακολουθούν παντού. Ανάλογα με το pet που έχεις το pet σου αναβαθμίζεται επίπεδο όσο κάνεις διάφορα πράγματα, όπως για παράδειγμα να χτυπάς τα mobs ή να δέχεσαι damage. Κάθε Pet έχει τον δικό του χαρακτήρα και σου δίνει ορισμένα έξτρα χαρακτηριστικά που σε ενισχύοουν μέσα στο παιχνίδι. 
+
+Μπορείς να τύχεις Pets είτε από τα Crates, είτε από τα Events, είτε κάνοντας Donate.
+
+Για να δεις τα διαθέσιμα pets σου και τις δυνατότητες τους απλά γράφεις `/pets`.
+
+Ακολουθεί μια λίστα με τα υπάρχοντα Pets
+
+| Pets | Περιγραφή |
+| --- | --- |
+| ![0nb49nlcmjedkonlbmtr](https://user-images.githubusercontent.com/103040116/194642286-64af36cf-e729-45a5-9aea-803f659b56d6.png) | <img src="https://user-images.githubusercontent.com/103040116/194642454-1dfa79d8-0016-4c57-8fce-98e627e1b3a5.png" width=60% height=60%> |
+| ![1fjzlg6hyefztoshuull](https://user-images.githubusercontent.com/103040116/194642752-36f46d33-ea12-4a42-98e3-f83a2eacba2d.png) | <img src="https://user-images.githubusercontent.com/103040116/194643300-a2701993-63ce-4743-85a8-a4a446193f1c.png" width=60% height=60%>  |
+| ![6ictnep1uzqm3wqh8bsm](https://user-images.githubusercontent.com/103040116/194642807-cf407848-924e-4c37-8fba-77e62608ee20.png) | <img src="https://user-images.githubusercontent.com/103040116/194643419-133a1326-b7bd-4f28-b2ce-16f82d962561.png" width=60% height=60%>  |
+| ![eoas5exfasj2kh1vobxe](https://user-images.githubusercontent.com/103040116/194642836-4eedcd37-c6c9-44ad-bf66-de03c6624afc.png) | <img src="https://user-images.githubusercontent.com/103040116/194643592-09679972-6b50-4c1b-8357-6ea994bcbe3a.png" width=60% height=60%> |
+| ![f7gak6uqnno1tobmb1tm](https://user-images.githubusercontent.com/103040116/194642868-5f9fe7f7-124f-4c67-a1f0-3bdd9caa1de4.png) | <img src="https://user-images.githubusercontent.com/103040116/194643700-640c0610-1cf5-4767-97b5-842c5305f3d4.png" width=60% height=60%> |
+| ![fhxmti4pczssq9i6fmza](https://user-images.githubusercontent.com/103040116/194642881-6b1ba3c7-536b-4f65-bd4f-6ccfaeec6305.png) | <img src="https://user-images.githubusercontent.com/103040116/194643774-88776e6f-4562-4dcc-acd8-32e1cd99a7da.png" width=60% height=60%> |
+| ![gbg0tenhyt01adizjc80](https://user-images.githubusercontent.com/103040116/194642900-1dd90d85-542d-49a1-acc3-26ec224efecf.png) | <img src="https://user-images.githubusercontent.com/103040116/194643864-9bb4c1de-f2d2-451d-985b-43f8d050f8ce.png" width=60% height=60%> |
+| ![gytxucutmmpketrkufaw](https://user-images.githubusercontent.com/103040116/194642992-a677d920-b527-482d-bdd5-5cef4e209cbc.png) | <img src="https://user-images.githubusercontent.com/103040116/194643895-3482ec44-8c0e-4107-b4e0-ffa94fcbeea4.png" width=60% height=60%> |
+| ![irppqfmmv5sb9k2ffbhg](https://user-images.githubusercontent.com/103040116/194642942-09b8f577-30a3-470c-8567-8471778380cd.png) | <img src="https://user-images.githubusercontent.com/103040116/194643979-72ea0b73-6412-4171-a0eb-ea9f61c8ade4.png" width=60% height=60%> |
+| ![npka2mxs3agvjhh9q7zi](https://user-images.githubusercontent.com/103040116/194643017-8d222330-7a03-4d22-998f-26454c44f870.png) | <img src="https://user-images.githubusercontent.com/103040116/194644047-d366c9d1-a04a-4759-9d55-163db2d26df5.png" width=60% height=60%> |
+| ![qgzrc2vvym6zh26uiak4](https://user-images.githubusercontent.com/103040116/194643041-642f8682-9f1e-4cee-a731-00f321058238.png) | <img src="https://user-images.githubusercontent.com/103040116/194644155-25974140-9f12-4330-9bb2-f938b714b491.png" width=60% height=60%> |
+| ![rc3dqvbdb5mzjbt9uawj](https://user-images.githubusercontent.com/103040116/194643070-a1ba9c23-1b97-4c6d-a28b-314f6093e83a.png) | <img src="https://user-images.githubusercontent.com/103040116/194644577-cea24239-a7d5-4705-985d-4cfb1b57c0a9.png" width=60% height=60%> |
+| ![wsow5ti27umfa8ugdzhe](https://user-images.githubusercontent.com/103040116/194643093-9f473d38-862a-41eb-9f41-3d467088e865.png) | <img src="https://user-images.githubusercontent.com/103040116/194644408-3f0bd55a-cf1b-433f-a3a9-6b60bc220454.png" width=60% height=60%> |
+| ![z4di8qhib5o1rdpv6nhi](https://user-images.githubusercontent.com/103040116/194643125-87b6a01d-6e48-44d6-ad6e-e31f1906aa51.png) | <img src="https://user-images.githubusercontent.com/103040116/194644453-1f764001-31f4-40fe-b189-5db5ca407a71.png" width=60% height=60%> |
