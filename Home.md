@@ -9,7 +9,7 @@
 1. [Claim System (Kingdoms)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Kingdoms)
 2. [Dungeons](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeons)
 3. [Skills](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skills)
-4. Pets
+4. [Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
 5. Auction House
 6. Shop
 7. Jobs
