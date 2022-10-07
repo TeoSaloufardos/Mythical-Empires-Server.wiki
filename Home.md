@@ -12,7 +12,7 @@
 4. [Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
 5. [Auction House](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Auction-House)
 6. [Shop](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Shop)
-7. Jobs
+7. [Jobs](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Jobs)
 8. PvP Arena
 9. Custom Enchants
 10. Λειτουργίες του Server (Lag Reducer etc)
