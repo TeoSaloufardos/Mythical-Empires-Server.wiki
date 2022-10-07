@@ -19,7 +19,7 @@
 11. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
 12. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
 13. [Dungeon Masters](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeon-Masters)
-14. Help (Tickets etc)
+14. [Help (Tickets etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Help-(Tickets-etc))
 15. Discord
 16. Social
 17. Votes (Top Voters)
