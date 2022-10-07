@@ -16,12 +16,13 @@
 8. [PvP Arena](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/PvP-Arena)
 9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
 10. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
-11. Tags
+11. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
 12. Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)
-13. Help (Tickets etc)
-14. Discord
-15. Social
-16. Votes (Top Voters)
+13. Dungeon Masters
+14. Help (Tickets etc)
+15. Discord
+16. Social
+17. Votes (Top Voters)
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
