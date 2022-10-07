@@ -26,6 +26,6 @@
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
-ip: play.mythical-empires.com
+IP: play.mythical-empires.com
 
 Mythical Empires Server© 2018-2022
