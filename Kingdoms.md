@@ -26,6 +26,7 @@
 | /k truce (Kingdom Name) | Για να κάνεις ένα Kingdom ως αρκετά έμπιστο |
 | /k revoke (Kingdom Name) | Να αφαιρέσεις κάποιο Kingdom απο Ally/Enemy|Truce |
 | /k chat (Ally/Truce/Global/Kingdom) | Για να μιλάς σε συγκεκριμένες ομάδες χώρις να φαίνεται στο public chat (Εξαιρείται η επιλογή Global που ειναι το Public Chat |
+| /k pvp | Για να ορίσεις εσύ εαν θα είσαι διαθέσιμος σε PvP ή όχι |
 
 # Πύργοι (Turrets)
 
