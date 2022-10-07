@@ -22,29 +22,56 @@
 | Status: | Δείχνει σε ποια κατάσταση βρίσκεται το Dungeon (Waiting,Starting,In-Game) |
 
 **Mist Forest**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639311-6929fee6-b8e6-43b4-892a-136c7cb26b8d.png" width=40% height=40%>
 
 **BlazeBurn**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639326-82b235fa-17cf-4892-bddf-9dc10f9b73bc.png" width=40% height=40%>
 
 **IceCrown**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639357-e2e1e692-e461-4a5c-bedc-8677a81c1def.png" width=40% height=40%>
 
 **Witchland**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639347-95f1d59d-57e6-48d4-9ffb-7d5551b52767.png" width=40% height=40%>
 
 **Aqua**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639366-6bff6414-b8be-455d-8594-58968ce16bab.png" width=40% height=40%>
 
 **Lunar**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639372-4bc88949-6806-4e08-8607-fd4077f06ce8.png" width=40% height=40%>
 
 **Osiris**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639425-f13b6f69-6465-4f27-9fb3-e0473787aac1.png" width=40% height=40%>
 
 **Dragon Lair (Shadowlands)**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639440-f99e5e54-b35a-406d-95e8-180e171fd50b.png" width=40% height=40%>
 
 **Goddes Valley (Lightworlds)**
+
+***
+
 <img src="https://user-images.githubusercontent.com/103040116/194639457-3858017a-5ef2-4255-8c39-137489ed9030.png" width=40% height=40%>
 
