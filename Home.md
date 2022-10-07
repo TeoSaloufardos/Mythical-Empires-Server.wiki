@@ -4,4 +4,25 @@
 
 Εδώ μπορείς να βρεις χρήσιμες οδηγιές που αφορούν τις λειτουργίες του Server.
 
-Κατηγορίες όπως
+-= **Κατηγορίες** =-
+
+1. Claim System (Kingdoms)
+2. Skills
+3. Dungeons
+4. Pets
+5. Auction House
+6. Shop
+7. Jobs
+8. PvP Arena
+9. Custom Enchants
+10. Λειτουργίες του Server (Lag Reducer etc)
+11. Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)
+12. Help (Tickets etc)
+13. Discord
+14. Social
+15. Votes (Top Voters)
+
+*Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
+
+ip: play.mythical-empires.com
+Mythical Empires Server© 2018-2022
