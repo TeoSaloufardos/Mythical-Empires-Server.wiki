@@ -4,10 +4,4 @@
 
 Εδώ μπορείς να βρεις χρήσιμες οδηγιές που αφορούν τις λειτουργίες του Server.
 
-# Header 1
-
-# Ariania Grande
-
-# Yeaaaah
-
-# Ante kai mou ston diaolo theofanh
+Κατηγορίες όπως
