@@ -7,8 +7,8 @@
 -= **Κατηγορίες** =-
 
 1. [Claim System (Kingdoms)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Kingdoms)
-2. Skills
-3. Dungeons
+2. [Dungeons](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeons)
+3. [Skills](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skills)
 4. Pets
 5. Auction House
 6. Shop
