@@ -17,7 +17,7 @@
 9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
 10. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
 11. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
-12. Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)
+12. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
 13. Dungeon Masters
 14. Help (Tickets etc)
 15. Discord
