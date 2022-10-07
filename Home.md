@@ -20,9 +20,9 @@
 12. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
 13. [Dungeon Masters](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeon-Masters)
 14. [Help (Tickets etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Help-(Tickets-etc))
-15. Discord
-16. Social
-17. Votes (Top Voters)
+15. [Discord](https://discord.gg/qx5H4tFE5j)
+16. [Social Media](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Social)
+17. [Votes](https://linktr.ee/mythical.empires.server)
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
