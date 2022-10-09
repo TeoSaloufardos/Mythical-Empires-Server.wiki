@@ -15,14 +15,16 @@
 7. [Jobs](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Jobs)
 8. [PvP Arena](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/PvP-Arena)
 9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
-10. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
-11. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
-12. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
-13. [Dungeon Masters](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeon-Masters)
-14. [Help (Tickets etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Help-(Tickets-etc))
-15. [Discord](https://discord.gg/qx5H4tFE5j)
-16. [Social Media](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Social)
-17. [Votes](https://linktr.ee/mythical.empires.server)
+10. Tokens/Lore (Lore του Server)
+11. Skins
+12. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
+13. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
+14. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
+15. [Dungeon Masters](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeon-Masters)
+16. [Help (Tickets etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Help-(Tickets-etc))
+17. [Discord](https://discord.gg/qx5H4tFE5j)
+18. [Social Media](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Social)
+19. [Votes](https://linktr.ee/mythical.empires.server)
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
