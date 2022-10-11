@@ -16,7 +16,7 @@
 8. [PvP Arena](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/PvP-Arena)
 9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
 10. Tokens/Lore (Lore του Server)
-11. Skins
+11. [Skins](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skin)
 12. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
 13. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
 14. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
