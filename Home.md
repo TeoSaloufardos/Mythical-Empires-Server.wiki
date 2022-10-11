@@ -15,7 +15,7 @@
 7. [Jobs](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Jobs)
 8. [PvP Arena](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/PvP-Arena)
 9. [Custom Enchants](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
-10. Mythical Tokens/Soul Tokens/Celesti Runes
+10. Mythical Tokens/Soul Tokens/Celestia Runes (Lore)
 11. [Skins](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skin)
 12. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
 13. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
