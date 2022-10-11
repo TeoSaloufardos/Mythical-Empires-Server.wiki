@@ -11,4 +11,4 @@ Skins
 Στην φωτογραφία φαίνεται με ποιον τρόπο βρίσκετε το URL ενός skin από το προαναφερθέν site.
 
 
-<img src="https://user-images.githubusercontent.com/103040116/195179385-5da8beb4-8707-442f-b95c-48e02512501d.png" width=40% height=40%>
+<img src="https://user-images.githubusercontent.com/103040116/195179385-5da8beb4-8707-442f-b95c-48e02512501d.png" width=60% height=60%>
