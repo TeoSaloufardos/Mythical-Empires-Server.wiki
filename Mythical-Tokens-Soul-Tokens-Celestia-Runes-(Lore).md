@@ -5,3 +5,6 @@
 `Celestia Runes:` Με τα Celestia Runes μπορείς να αγοράσεις τα βιβλία που συμπεριλαμβάνουν την `ιστορία του Server (Lore)` στην περιοχή `(/warp Lore)` και επίσης μπορείς να αγοράσεις και Artifacts τα οποία και αυτά βρίσκονται στην κέντρο του Spawn στην περιοχη `(/warp Enchanters) `
 
 [Τι είναι τα Custom Enchants?](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Custom-Enchants)
+
+
+<img src="https://user-images.githubusercontent.com/103040116/195181378-5ab80abf-02c5-41d8-9b44-41d6d82b59a9.jpg" width=50% height=50%>
