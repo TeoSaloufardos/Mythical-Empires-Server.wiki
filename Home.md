@@ -19,7 +19,7 @@
 11. [Skins](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Skin)
 12. [Λειτουργίες του Server (Lag Reducer etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82-%CF%84%CE%BF%CF%85-Server-(Lag-Reducer-etc))
 13. [Tags](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Tags)
-14. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Staff-(Support-Guide-Team-Manager-Senior-Builder-Junior-Builder))
+14. [Staff (Support/Guide/Team Manager/Senior Builder/Junior Builder)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Mythical-Tokens-Soul-Tokens-Celestia-Runes-(Lore)))
 15. [Dungeon Masters](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Dungeon-Masters)
 16. [Help (Tickets etc)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Help-(Tickets-etc))
 17. [Discord](https://discord.gg/qx5H4tFE5j)
