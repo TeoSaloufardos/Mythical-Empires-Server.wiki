@@ -58,4 +58,10 @@ Halloween Crate (/warp Halloween)
 
 <img src="https://user-images.githubusercontent.com/103040116/197080353-2148449a-989d-4698-8421-c0012f82405f.png" width=38% height=38%>
 
+***
+
 **🧹🦴 Happy Halloween 💀🎃**
+
+***
+
+💗 Ευχαριστούμε θερμά τα παίδια που αφιέρωσαν χρόνο απο το gameplay τους στο να φτίαξουν μια μικρή πίστα (Halloween Preparation / Event Lobby) για όλους εσάς (Skmpouts, Nickandious, Eu8imios, Not_Maria, Unicorn) 💗
