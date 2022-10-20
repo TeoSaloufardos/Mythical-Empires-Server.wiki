@@ -3,6 +3,7 @@
 * Σε αυτήν την σελίδα του Wiki θα βρεις ότι χρειάζεσαι να ξέρεις για το Halloween Event, για τις πίστες, για τις ενέργειες που πρέπει να κάνεις και γενικότερα έναν αναλυτικό οδηγό για να σου λυθούν τυχόν απορίες σου.
 
 ❓Πως μπορώ να παίξω
+
 👌Στο φετινό Halloween Event υπάρχουν 3 διαφορετικές κατηγορίες παιχνιδιών.
 
 
@@ -45,3 +46,16 @@
 | <img src="https://user-images.githubusercontent.com/103040116/197079741-cf36897c-056c-4020-846f-346470ca2a5c.png" width=38% height=38%> | Αυτό είναι το `Halloween Event Ticket` και με αυτό μπορείς να μπεις στην δεύτερη κατά σειρά πίστα, μπορείς να το αποκτήσεις παίζοντας στο Preparation και αφόυ μαζέψεις Candies να τα ανταλλάξεις για αυτό στον Preparation Trader |
 | <img src="https://user-images.githubusercontent.com/103040116/197079777-60ff268c-2b38-438d-b783-fec16d34711e.png" width=38% height=38%> | Αυτό είναι το `Trick Or Treat Basket` και με αυτό και μόνο αυτό μπορείς να μπεις στην 3η κατά σειρά πίστα. Μπορείς να το αποκτήσεις αφού ολοκληρώσεις το Halloween Event ή εαν έχεις πολλά Candies και το αγοράσεις από έναν Trader |
 
+***
+
+Halloween Area (/warp Halloween)
+
+<img src="https://user-images.githubusercontent.com/103040116/197080237-69016849-38a7-4323-b42f-c82ef15dc5f9.png" width=38% height=38%>
+
+***
+
+Halloween Crate (/warp Halloween)
+
+<img src="https://user-images.githubusercontent.com/103040116/197080353-2148449a-989d-4698-8421-c0012f82405f.png" width=38% height=38%>
+
+**🧹🦴 Happy Halloween 💀🎃**
