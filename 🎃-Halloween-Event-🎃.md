@@ -46,6 +46,8 @@
 | <img src="https://user-images.githubusercontent.com/103040116/197079741-cf36897c-056c-4020-846f-346470ca2a5c.png" width=38% height=38%> | Αυτό είναι το `Halloween Event Ticket` και με αυτό μπορείς να μπεις στην δεύτερη κατά σειρά πίστα, μπορείς να το αποκτήσεις παίζοντας στο Preparation και αφόυ μαζέψεις Candies να τα ανταλλάξεις για αυτό στον Preparation Trader |
 | <img src="https://user-images.githubusercontent.com/103040116/197079777-60ff268c-2b38-438d-b783-fec16d34711e.png" width=38% height=38%> | Αυτό είναι το `Trick Or Treat Basket` και με αυτό και μόνο αυτό μπορείς να μπεις στην 3η κατά σειρά πίστα. Μπορείς να το αποκτήσεις αφού ολοκληρώσεις το Halloween Event ή εαν έχεις πολλά Candies και το αγοράσεις από έναν Trader |
 
+[+2 Νέα συλλεκτικά Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
+
 ***
 
 Halloween Area (/warp Halloween)
