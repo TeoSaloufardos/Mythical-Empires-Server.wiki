@@ -6,7 +6,7 @@
 
 ***
 Εδω μπορείς να βρεις τον οδηγό για το νέο μας Halloween Event, καλή διασκέδαση
-🎃 `Halloween Event Wiki` 🎃
+[🎃 `Halloween Event Wiki` 🎃](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%F0%9F%8E%83-Halloween-Event-%F0%9F%8E%83)
 
 ***
 
