@@ -4,12 +4,6 @@
 
 Εδώ μπορείς να βρεις χρήσιμες οδηγιές που αφορούν τις λειτουργίες του Server.
 
-***
-Εδω μπορείς να βρεις τον οδηγό για το νέο μας Halloween Event, καλή διασκέδαση
-[🎃 `Halloween Event Wiki` 🎃](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/%F0%9F%8E%83-Halloween-Event-%F0%9F%8E%83)
-
-***
-
 -= **Κατηγορίες** =-
 
 1. [Claim System (Kingdoms)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Kingdoms)
