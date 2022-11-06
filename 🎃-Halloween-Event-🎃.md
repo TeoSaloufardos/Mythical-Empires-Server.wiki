@@ -1,5 +1,6 @@
 
-**# No longer exists**
+# -= No longer exists (Limited Time Event) =-
+*Το event αυτό έχει τελειώσει αλλά μπορείς να δεις πως ήταν το halloween event μας.
 
 Σε καλώς ορίζουμε στο Halloween Event του Server.
 
