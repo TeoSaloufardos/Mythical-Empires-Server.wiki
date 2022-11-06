@@ -1,5 +1,5 @@
 
-# `**No longer exists**`
+**# No longer exists**
 
 Σε καλώς ορίζουμε στο Halloween Event του Server.
 
