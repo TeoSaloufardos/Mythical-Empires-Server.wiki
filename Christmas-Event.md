@@ -1,5 +1,5 @@
 
-# -= Cristmas Event (Limited Time Event) =- (Running)
+# -=  🎁 ⛄ Cristmas Event 🎁 ⛄(Limited Time Event) =- (Running)
 
 Σε καλώς ορίζουμε στο Christmas Event του Server.
 
@@ -48,24 +48,30 @@
 | <img src="https://user-images.githubusercontent.com/103040116/205533791-8977b28a-026c-44fb-940a-cc80824ae18c.png" width=38% height=38%> | Αυτό είναι το `Christmas Tree` και με αυτό μπορείς να μπεις στο Christmas Main Stage.|
 | <img src="https://user-images.githubusercontent.com/103040116/205533857-a48a05ae-2b08-4bcd-b929-2cd9fecc68f2.png" width=38% height=38%> | Αυτό είναι το `Christmas Holy Candle` και με αυτό και μόνο αυτό μπορείς να μπεις στην 3η κατά σειρά πίστα (Carol).
 
-[+2 Νέα συλλεκτικά Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
+[+3 Νέα συλλεκτικά Pets](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Pets)
 
 ***
 
-Halloween Area (/warp Halloween)
+Christmas Event Area (/warp Christmas)
 
-<img src="https://user-images.githubusercontent.com/103040116/197080237-69016849-38a7-4323-b42f-c82ef15dc5f9.png" width=38% height=38%>
-
-***
-
-Halloween Crate (/warp Halloween)
-
-<img src="https://user-images.githubusercontent.com/103040116/197080353-2148449a-989d-4698-8421-c0012f82405f.png" width=38% height=38%>
+<img src="https://user-images.githubusercontent.com/103040116/205533998-9ffdf0aa-9b91-4fc5-aeb3-809f44d7667a.png" width=38% height=38%>
 
 ***
 
-**🧹🦴 Happy Halloween 💀🎃**
+Christmas Crate Vol-1 [The Old One] (/warp Christmas)
+
+<img src="https://user-images.githubusercontent.com/103040116/205534069-10e98b7a-6390-498e-bfd6-7f5a6b9ebe2e.png" width=38% height=38%>
 
 ***
 
-💗 Ευχαριστούμε θερμά τα παίδια που αφιέρωσαν χρόνο απο το gameplay τους στο να φτίαξουν μια μικρή πίστα (Halloween Preparation / Event Lobby) για όλους εσάς (Skmpouts, Nickandious, Eu8imios, Not_Maria, Unicorn) 💗
+Christmas Crate Vol-2 [The New One] (/warp Christmas)
+
+<img src="https://user-images.githubusercontent.com/103040116/205534106-a5393a72-f7cd-4171-8548-05ae25f4ff47.png" width=38% height=38%>
+
+***
+
+**🎄🎅 Merry Christmas 🎅🎄**
+
+***
+
+ 🎁 ⛄ Ευχαριστούμε θερμά τα παίδια που αφιέρωσαν χρόνο απο το gameplay τους στο να φτίαξουν μια μικρή πίστα (Christmas Preparation / Event Lobby) για όλους εσάς (Skmpouts, Nickandious, D4rkS0uls, Nighst4r)  🎁 ⛄
