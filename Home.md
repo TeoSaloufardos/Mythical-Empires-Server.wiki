@@ -4,6 +4,14 @@
 
 Εδώ μπορείς να βρεις χρήσιμες οδηγιές που αφορούν τις λειτουργίες του Server.
 
+***
+🎅 🤶 🎄 🦌 🎁 ⛄
+
+[Εδώ μπορείς να διαβάσεις μερικές πληροφορίες για το νέο μας Χριστουγεννιάτικο Event που είναι ενεργό αυτήν την στιγμή.](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Christmas-Event)
+
+🎅 🤶 🎄 🦌 🎁 ⛄
+***
+
 -= **Κατηγορίες** =-
 
 1. [Claim System (Kingdoms)](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Kingdoms)
