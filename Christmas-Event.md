@@ -1,5 +1,5 @@
 
-# -=  🎁 ⛄ Cristmas Event 🎁 ⛄(Limited Time Event) =- (Running)
+# -=⛄Cristmas Event⛄(Limited Time Event) =- (Running)
 
 Σε καλώς ορίζουμε στο Christmas Event του Server.
 
