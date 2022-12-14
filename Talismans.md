@@ -1,4 +1,42 @@
-**# Talismans**
+# Talismans
+
+### Τα Talismans είναι μικρά αντικείμενα τα οποία βαζοντάς τα στο inventory σου ή στο `/talisman bag` σου, σου προσφέρουν διάφορες δυνατότητες και ενισχύσεις. Για αρχή έχεις στην διαθεσή σου μόνο ένα Talisman το οποίο μπορεί να είναι ενεργοποιημένο, απο εκεί και πέρα ο αριθμός των διαθέσιμων Talismas που μπορούν να σου προσφέρουν ενισχύσεις αυξάνεται ανάλογα με το Rank που έχεις στην κατοχή σου. **ΕΦΟΡΑ ΤΑ ΕΝΕΡΓΑ TALISMANS ΚΑΙ ΟΧΙ ΤΑ BAG SLOTS**.
+
+| Rank | Ενεργά Talismans (Οχι bag slots) |
+| --- | --- |
+| Citizen | 1 |
+| Terran | 2 |
+| Infernal | 2 |
+| Ice Glacier | 3 |
+| Sorcery | 3 |
+| Lunar | 3 |
+| Osiris | 4 |
+| Shadowbringer | 4 |
+| Lightbearer | 4 |
+| Guardian | 5 |
+| Winter Wonderland | 3 |
+
+### Παρακάτω μπορείς να δεις τα ενεργά Bag Slots που έχει στην διαθεσή του κάθε Rank. **ΠΡΟΣΟΧΗ** εαν το Rank σου έχει 5 Bag Slots που είναι γεμάτα και μπορείς να έχεις ενεργά 2 Talismans τότε μόνο 2 Talismans θα σου δίνουν ενισχύσεις ανεξάρτητα το πόσα bag slots έχεις ενεργά.
+
+| Rank | Bag Slots |
+| --- | --- |
+| Citizen | 4 |
+| Terran | 5 |
+| Infernal | 5 |
+| Ice Glacier | 7 |
+| Sorcery | 7 |
+| Lunar | 7 |
+| Osiris | 9 |
+| Shadowbringer | 9 |
+| Lightbearer | 9 |
+| Guardian | 15 |
+| Winter Wonderland | 7 |
+
+
+***
+Παρακάτω μπορείς να δεις αναλυτικά όλα τα Talismans που είναι ενεργά αυτήν την στιγμή στον Server.
+
+Επιπλέον δίνεται η δυνατότητα στους παίκτες με Donate να αποκτήσουν κλειδιά για να ανοίξουν το κουτί που περιλαμβάνει όλα τα ενεργά και διαθέσιμα talismans του Server. (https://mythical-empires.craftingstore.net/category/362734)
 
 | Talismans | Περιγραφή |
 | --- | --- |
@@ -44,6 +82,7 @@
 | <img src="https://user-images.githubusercontent.com/103040116/207492230-467bd6fc-bfe7-4433-8c8f-089066941d5d.png" width=60% height=60%> | <img src="https://user-images.githubusercontent.com/103040116/207492298-70058157-f194-4e52-b5fc-d3d61356151d.png" width=60% height=60%> |
 | <img src="https://user-images.githubusercontent.com/103040116/207492235-5c6d1aa9-5d77-496d-a5d6-934a6f7adbfb.png" width=60% height=60%> | <img src="https://user-images.githubusercontent.com/103040116/207492304-2e815b9b-165d-49eb-804e-6f438bb8f117.png" width=60% height=60%> |
 | <img src="https://user-images.githubusercontent.com/103040116/207492238-e1f35b54-a84f-4abd-86e8-65a164cbb66a.png" width=60% height=60%> | <img src="https://user-images.githubusercontent.com/103040116/207492308-1af36ee6-bd9a-406a-98ba-3332356512d9.png" width=60% height=60%> |
+
 
 
 
