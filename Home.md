@@ -33,6 +33,7 @@
 17. [Discord](https://discord.gg/qx5H4tFE5j)
 18. [Social Media](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Social)
 19. [Votes](https://linktr.ee/mythical.empires.server)
+20. [Talismans](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Talismans)
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
