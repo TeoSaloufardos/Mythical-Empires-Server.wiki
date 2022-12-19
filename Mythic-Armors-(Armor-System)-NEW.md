@@ -36,6 +36,18 @@ FAQ
 
 
 
+***
 
 
+
+
+
+# Advancement Shards 
+(Μια προβολη με το πως μοιαζουν τα Shards και το πως μετατρεπεται ενα Armor μετα την τοποθετηση του)
+
+### Ετσι μοιαζουν τα Shards των Mythic Armors
+<img src="https://user-images.githubusercontent.com/103040116/208343542-31d4d0db-9c2d-4637-9f38-37155757c96d.png" width=25% height=25%>
+
+### Μεσα στο Armor οταν τοποθετηθει ενα Advancement Shard βγαζει μια εξτρα κατηγορια που λεγεται ADVANCED BONUS και προσφερει εξτρα χαρακτηριστικα στο Armor.
+<img src="https://user-images.githubusercontent.com/103040116/208343557-37b5e913-36e2-4911-93ee-ae7c134526fd.png" width=25% height=25%>
 
