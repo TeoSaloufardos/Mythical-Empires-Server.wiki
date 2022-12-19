@@ -19,7 +19,7 @@ FAQ
 - Θέλω να βάλω Elytra στην θέση του Chest plate μου, χάνω το set bonus?
 > Ναι, αλλά υπάρχει η δυνατότητα να βάλεις συγκεκριμένο Elytra από το συγκεκριμένο Mythic Class που έχεις. Τα Elytra αυτά μπορείς να τα βρεις μέσα σε Dungeons Crates ανάλογα με την κλάση του Mythic Armor που θέλεις.
 
-Τα Elytra μπορούν να αναβαθμιστούν σαν Armors και αυτά σε Default->Iron->Diamond->Netherite και όλα τα Custom Tiers φυσικά.
+⚠️ Τα Elytra μπορούν να αναβαθμιστούν σαν Armors και αυτά σε Default->Iron->Diamond->Netherite και όλα τα Custom Tiers φυσικά.
 
 
 ***
