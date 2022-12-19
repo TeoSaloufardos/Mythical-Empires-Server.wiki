@@ -27,17 +27,15 @@ FAQ
 
 Παρακάτω μπορείς να δεις τα buffs των **TIERS** (Παρουσιαζεται το Citizen Armor με ολα τα διαθεσιμα Tiers που υπαρχουν μεσα στον Server)
 
-<img src="https://user-images.githubusercontent.com/103040116/208342722-e989163b-0e93-4645-a506-ddf500285687.png" width=25% height=25%>
-<img src="https://user-images.githubusercontent.com/103040116/208342728-724e3668-aa53-4653-a872-d3f198b226e8.png" width=25% height=25%>
-<img src="https://user-images.githubusercontent.com/103040116/208342731-1132f360-49f8-4a0d-ad10-a8f5a09f9303.png" width=25% height=25%>
-<img src="https://user-images.githubusercontent.com/103040116/208342736-2929326e-cf08-4b16-9744-197ae16fdb81.png" width=25% height=25%>
-<img src="https://user-images.githubusercontent.com/103040116/208342745-5743fa65-af89-4a57-b9e1-f3b33f1a62cc.png" width=25% height=25%>
-<img src="https://user-images.githubusercontent.com/103040116/208342748-1f7ee0d3-a0b2-4081-a3b9-48188549ce15.png" width=25% height=25%>
-
+<img src="https://user-images.githubusercontent.com/103040116/208449204-a60851d9-52ea-4d8f-ab56-7d77a632280a.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449215-4887ddfa-8715-44dc-825f-10d66cbc9c0d.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449222-0a3073f7-5ec2-47c1-9030-ef550f07ec71.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449226-32e3158a-09d3-422b-bba7-e5e9c0367f33.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449231-be04c40d-23f1-4333-8746-50a38f3f747b.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449233-c09a1e52-4954-49a8-acc7-8746cb4a5137.png" width=25% height=25%>
 
 
 ***
-
 
 
 
@@ -49,5 +47,5 @@ FAQ
 <img src="https://user-images.githubusercontent.com/103040116/208343542-31d4d0db-9c2d-4637-9f38-37155757c96d.png" width=25% height=25%>
 
 ### Μεσα στο Armor οταν τοποθετηθει ενα Advancement Shard βγαζει μια εξτρα κατηγορια που λεγεται ADVANCED BONUS και προσφερει εξτρα χαρακτηριστικα στο Armor.
-<img src="https://user-images.githubusercontent.com/103040116/208343557-37b5e913-36e2-4911-93ee-ae7c134526fd.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208449530-cb359777-adb2-4ba6-b46a-63d55cb820da.png" width=25% height=25%>
 
