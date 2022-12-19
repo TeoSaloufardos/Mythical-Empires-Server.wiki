@@ -7,7 +7,7 @@
 
 Κάθε Armor Set έχει το δικό του set bonus που σημαίνει πως εάν φοράς όλο το set από την ιδιά κλαση-ρανκ αποκτάς κάποια οφέλη. Για αρχή το απλό Set σου προσφέρει ορισμένα bonus αλλά πάντα και εάν μικρό debuff. Εκτός από set bonus που μπορείς να αποκτήσεις ορισμένα advanced bonuses βάζοντας πάνω στα κομμάτια της Armor τα Advanced Shard του κάθε Armor. (Πχ Infernal Armor => Advancement Shard: Infernal [ παρακάτω υπάρχουν και φωτογραφίες])
 
-FAQ
+# FAQ
 - Είναι υποχρεωτικό να φτιάξω τα καινούργια Armors ή μπορώ να φτιάξω και τα κλασικά Armors?
 > Μπορείς φυσικά ακόμα να φτιάξεις τα κανονικά Armors του Minecraft, αλλά προτείνουμε να στηριχθείς πάνω στο πρώτο Mythic Armor του Citizen και το αναβαθμίσεις με τις μεθόδους αναβάθμισης του Tier, Enchants και Advancement.
 - Πως μπορώ να αναβαθμίσω την Mythic Armor μου στο θέμα του Tier (Iron, Diamond, Netherite και Custom Tiers)?
@@ -27,6 +27,7 @@ FAQ
 
 Παρακάτω μπορείς να δεις τα buffs των **TIERS** (Παρουσιαζεται το Citizen Armor με ολα τα διαθεσιμα Tiers που υπαρχουν μεσα στον Server)
 
+
 <img src="https://user-images.githubusercontent.com/103040116/208449204-a60851d9-52ea-4d8f-ab56-7d77a632280a.png" width=25% height=25%>
 <img src="https://user-images.githubusercontent.com/103040116/208449215-4887ddfa-8715-44dc-825f-10d66cbc9c0d.png" width=25% height=25%>
 <img src="https://user-images.githubusercontent.com/103040116/208449222-0a3073f7-5ec2-47c1-9030-ef550f07ec71.png" width=25% height=25%>
@@ -34,10 +35,15 @@ FAQ
 <img src="https://user-images.githubusercontent.com/103040116/208449231-be04c40d-23f1-4333-8746-50a38f3f747b.png" width=25% height=25%>
 <img src="https://user-images.githubusercontent.com/103040116/208449233-c09a1e52-4954-49a8-acc7-8746cb4a5137.png" width=25% height=25%>
 
+Παρακάτω μπορείς να δεις τον δέντρο με τα Tiers, για παράαδειγμα εαν θέλεις να αναβαθμίσεις το Armor σου σε MANYULLYN θα πρεπει να σιγουρευτεις οτι το Armor σου ανήκει στο Tier Netherite, εαν δεν ανήκει τότε θα πρέπει να ακολουθήσεις το μονοπάτι. Εαν υποθέσουμε ότι το Armor σου είναι στο Default Tier θα πρέπει να φτιάξεις κρυστάλους Iron για αναβάθμιση σε Iron μετά να φτιάξεις κρυστάλους Diamond για να αναβαθμίσεις σε Diamond και στην συνέχεια σε Netherite. Μετά το Netherite για να αναβαθμίσεις σε MANYULLYN θα πρέπει να έχεις κερδίσει τους κρυστάλους MANYULLYN οι οποίοι ΔΕΝ φτιάχνονται αλλά κερδίζονται απο Crates οπως και ολοι οι κρύσταλοι (Cobalt, Osmium, Exotic, Ancient και Mythic).
+
+**ΠΡΟΣΟΧΗ**: Η διαδρομη που θα διαλέξεις θα είναι και αυτή που θα πρέπει να ακολουθήσεις εαν φτάσεις έως το σημείο του Exotic και τελικά θέλεις να πας στο Manyullyn θα πρέπει να φτιάξεις έναν κρύσταλο Default και να κάνεις Reset το Armor σου στην αρχή. 
+
+
+<img src="https://user-images.githubusercontent.com/103040116/208513693-87a2bdfe-11e9-4d61-9447-1e32fda4c2b0.png" width=25% height=25%>
+
 
 ***
-
-
 
 
 # Advancement Shards 
