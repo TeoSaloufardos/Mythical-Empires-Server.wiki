@@ -35,13 +35,14 @@
 <img src="https://user-images.githubusercontent.com/103040116/208449231-be04c40d-23f1-4333-8746-50a38f3f747b.png" width=25% height=25%>
 <img src="https://user-images.githubusercontent.com/103040116/208449233-c09a1e52-4954-49a8-acc7-8746cb4a5137.png" width=25% height=25%>
 
-Παρακάτω μπορείς να δεις τον δέντρο με τα Tiers, για παράαδειγμα εαν θέλεις να αναβαθμίσεις το Armor σου σε MANYULLYN θα πρεπει να σιγουρευτεις οτι το Armor σου ανήκει στο Tier Netherite, εαν δεν ανήκει τότε θα πρέπει να ακολουθήσεις το μονοπάτι. Εαν υποθέσουμε ότι το Armor σου είναι στο Default Tier θα πρέπει να φτιάξεις κρυστάλους Iron για αναβάθμιση σε Iron μετά να φτιάξεις κρυστάλους Diamond για να αναβαθμίσεις σε Diamond και στην συνέχεια σε Netherite. Μετά το Netherite για να αναβαθμίσεις σε MANYULLYN θα πρέπει να έχεις κερδίσει τους κρυστάλους MANYULLYN οι οποίοι ΔΕΝ φτιάχνονται αλλά κερδίζονται απο Crates οπως και ολοι οι κρύσταλοι (Cobalt, Osmium, Exotic, Ancient και Mythic).
+Παρακάτω μπορείς να δεις τον δέντρο με τα Tiers, για παράδειγμα εαν θέλεις να αναβαθμίσεις το Armor σου σε MANYULLYN θα πρεπει να σιγουρευτείς ότι το Armor σου ανήκει στο Tier Netherite, εαν δεν ανήκει τότε θα πρέπει να ακολουθήσεις το μονοπάτι. Εαν υποθέσουμε ότι το Armor σου είναι στο Default Tier θα πρέπει να φτιάξεις κρυστάλους Iron για αναβάθμιση σε Iron μετά να φτιάξεις κρυστάλους Diamond για να αναβαθμίσεις σε Diamond και στην συνέχεια σε Netherite. Μετά το Netherite για να αναβαθμίσεις σε MANYULLYN θα πρέπει να έχεις κερδίσει τους κρυστάλους MANYULLYN οι οποίοι ΔΕΝ φτιάχνονται αλλά κερδίζονται απο Crates οπως και ολοι οι κρύσταλοι (Cobalt, Osmium, Exotic, Ancient και Mythic).
 
 **ΠΡΟΣΟΧΗ**: Η διαδρομη που θα διαλέξεις θα είναι και αυτή που θα πρέπει να ακολουθήσεις εαν φτάσεις έως το σημείο του Exotic και τελικά θέλεις να πας στο Manyullyn θα πρέπει να φτιάξεις έναν κρύσταλο Default και να κάνεις Reset το Armor σου στην αρχή. 
 
 
-<img src="https://user-images.githubusercontent.com/103040116/208513693-87a2bdfe-11e9-4d61-9447-1e32fda4c2b0.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/103040116/208513693-87a2bdfe-11e9-4d61-9447-1e32fda4c2b0.png" width=80% height=80%>
 
+**Για να γυρίσεις πίσω το Armor σου θα πρέπει να φτιάξεις το Default Crystal (Όλες τις συνταγές για τα Crystals μπορείς να τις βρεις μέσα στο crafting table.**
 
 ***
 
