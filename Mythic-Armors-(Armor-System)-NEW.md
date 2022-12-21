@@ -1,17 +1,17 @@
-Τα Armors του Server αλλάζουν και πλέον αποκτούν την διάκια τους προσωπικότητα και χρώμα. Κάθε Armor πλέον αντιπροσωπεύει το rank με τα καταλληλά χρώματα του αφαιρώντας πλέον τα απρόσωπα μαύρα κοινά nephrite.
+Τα Armors του Server αλλάζουν και πλέον αποκτούν την δικιά τους προσωπικότητα και χρώμα. Κάθε Armor πλέον αντιπροσωπεύει το rank με τα καταλληλά χρώματα αφαιρώντας πλέον τα απρόσωπα μαύρα κοινά Netherite.
 
 **Μια μικρή περιγραφή**
-Τα Armors του Server πλέον αλλάζουν από τα βασικά Leather, Chain, Iron, Diamond, Netherite καταργούνται και έρχονται τα Leather Armors τα οποία όμως μπορούν να αναβαθμιστούν και να αποκτήσουν τις δυνατότητες του Iron, Diamond, Netherite κτλ. Κάποιος μπορεί να αναβαθμίσει τα Armors αυτά φτιάχνοντας τα καταλληλά Crystals τα οποία τοποθετώντας τα πάνω στα κομμάτια Armor αποκτούν τις δυνάμεις των Iron, Diamond, Netherite κτλ. Για να μπορέσεις να αναβαθμίσεις τα Armors σου πρέπει να ακολουθήσεις εάν συγκεκριμένο μονοπάτι το οποίο είναι απλό (Default -> Iron -> Diamond -> Netherite).
+Τα Armors του Server πλέον αλλάζουν από τα βασικά Leather, Chain, Iron, Diamond, Netherite και έρχονται τα Leather Armors τα οποία όμως μπορούν να αναβαθμιστούν και να αποκτήσουν τις δυνατότητες του Iron, Diamond, Netherite και ορισμένα Custom οπως Cobalt κτλ. 
 
-Εκτός από τα βασικά Armor upgrades υπάρχουν και ορισμένα εξτρά τα οποία είναι αρκετά σπάνια και δίνουν διάφορες σημαντικές αναβαθμίσεις κατευθείαν πάνω στα Armors.
+Εκτός από τα βασικά Armor upgrades υπάρχουν και ορισμένα εξτρά τα οποία είναι αρκετά σπάνια και δίνουν διάφορες σημαντικές αναβαθμίσεις κατευθείαν πάνω στα Armors. (Osmium, Mythic, Manfully, Exotic, Cobalt, Ancient)
 
-Κάθε Armor Set έχει το δικό του set bonus που σημαίνει πως εάν φοράς όλο το set από την ιδιά κλαση-ρανκ αποκτάς κάποια οφέλη. Για αρχή το απλό Set σου προσφέρει ορισμένα bonus αλλά πάντα και εάν μικρό debuff. Εκτός από set bonus που μπορείς να αποκτήσεις ορισμένα advanced bonuses βάζοντας πάνω στα κομμάτια της Armor τα Advanced Shard του κάθε Armor. (Πχ Infernal Armor => Advancement Shard: Infernal [ παρακάτω υπάρχουν και φωτογραφίες])
+Κάθε Armor Set έχει το δικό του set bonus που σημαίνει πως εάν φοράς όλο το set από την ιδιά κλαση-ρανκ αποκτάς κάποια οφέλη. Για αρχή το απλό Set σου προσφέρει ορισμένα bonus αλλά πάντα και ένα μικρό debuff. Εκτός από set bonus που μπορείς να αποκτήσεις ορισμένα advanced bonuses βάζοντας πάνω στα κομμάτια της Armor σου τα Advanced Shard του κάθε Armor. (Πχ Infernal Armor => Advancement Shard: Infernal [παρακάτω υπάρχουν και φωτογραφίες])
 
 # FAQ
 - Είναι υποχρεωτικό να φτιάξω τα καινούργια Armors ή μπορώ να φτιάξω και τα κλασικά Armors?
-> Μπορείς φυσικά ακόμα να φτιάξεις τα κανονικά Armors του Minecraft, αλλά προτείνουμε να στηριχθείς πάνω στο πρώτο Mythic Armor του Citizen και το αναβαθμίσεις με τις μεθόδους αναβάθμισης του Tier, Enchants και Advancement.
+> Μπορείς φυσικά ακόμα να φτιάξεις τα κανονικά Armors του Minecraft, αλλά προτείνουμε να στηριχθείς πάνω στο πρώτο Mythic Armor του Citizen και το αναβαθμίσεις με τις μεθόδους αναβάθμισης του Tier, Enchants και Advancement. (Ή κάποιου Rank εάν έχεις)
 - Πως μπορώ να αναβαθμίσω την Mythic Armor μου στο θέμα του Tier (Iron, Diamond, Netherite και Custom Tiers)?
-> Για τα πρώτα 3 Tiers μπορείς να δεις τα Recipes (Συνταγή) μέσα από τα Crafting Tables και να φτιάξεις τα Crystals που χρειάζονται για να αναβαθμίσεις από Default Tier έως το Netherite.
+> Για τα πρώτα 3 Tiers (Iron, Diamond, Netherite) μπορείς να δεις τα Recipes (Συνταγή) μέσα από τα Crafting Tables και να φτιάξεις τα Crystals που χρειάζονται για να αναβαθμίσεις από Default Tier έως το Netherite.
 - Πως μπορώ να αναβαθμίσω την Armor μου στα Custom Tier του Server (Δηλαδή διαφορετικά από Default, Iron, Diamond, Netherite)?
 > Για να μπορέσεις να αναβαθμίσεις την Mythic Armor σου στα Custom Tiers (Osmium, Mythic, Manfully, Exotic, Cobalt, Ancient) θα πρέπει να τα κερδίσεις μέσα από Crates (Event Crates, Advanced Voter Crate, Vote Party Crate και σε ορισμένα Dungeon Crates).
 - Μπορώ να έχω διαφορετικά κομμάτια Armor φόρεμα πχ Helmet Guardian, Chest plate Infernal, Leggings Ice Glacier, Boots Guardian ή ακόμα και από κανονικό Armor (Όχι Mythic-Custom Armor)?
@@ -56,3 +56,10 @@
 ### Μεσα στο Armor οταν τοποθετηθει ενα Advancement Shard βγαζει μια εξτρα κατηγορια που λεγεται ADVANCED BONUS και προσφερει εξτρα χαρακτηριστικα στο Armor.
 <img src="https://user-images.githubusercontent.com/103040116/208449530-cb359777-adb2-4ba6-b46a-63d55cb820da.png" width=25% height=25%>
 
+
+***
+# Έχεις ενα main Armor και θα ήθελες να μεταφέρεις τα enchants αυτού του Armor στο καινούργιου Mythic Armor?
+
+Μπορείς να το κάνεις ανοίγοντας ένα Ticket στο [Discord](https://discord.gg/qx5H4tFE5j). Το Mythic Armor που μπορείς να διαλέξεις για να μεταφερθούν τα Enchants σου είναι όλα τα Ranks που είναι κατώτερα από αυτό που έχεις.
+
+!Αίτηση μπορούν να κάνουν και οι Custom Kit κάτοχοι.
