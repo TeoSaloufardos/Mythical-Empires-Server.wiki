@@ -34,6 +34,7 @@
 18. [Social Media](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Social)
 19. [Votes](https://linktr.ee/mythical.empires.server)
 20. [Talismans](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Talismans)
+21. [Mythic Armors (Armor System) NEW](https://github.com/TeoSaloufardos/Mythical-Empires-Server/wiki/Mythic-Armors-(Armor-System)-NEW)
 
 *Μπορείς να κάνεις click πάνω σε κάποια από τις παραπάνω επιλογές για να δεις πληροφορίες σχετικά με την κατηγοριά που θέλεις
 
