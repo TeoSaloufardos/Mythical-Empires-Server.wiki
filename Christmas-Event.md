@@ -1,5 +1,8 @@
 
-# -=⛄Cristmas Event⛄(Limited Time Event) =- (Running)
+# -=⛄Cristmas Event⛄(Limited Time Event) =- (Ended)
+
+
+# ΤΟ ΕΒΕΝΤ ΔΕΝ ΤΡΕΧΕΙ ΑΥΤΗΝ ΤΗΝ ΠΕΡΙΟΔΟ ΣΤΟΝ ΣΕΡΒΕΡ
 
 Σε καλώς ορίζουμε στο Christmas Event του Server.
 
