@@ -32,6 +32,12 @@
 | ![z4di8qhib5o1rdpv6nhi](https://user-images.githubusercontent.com/103040116/221223637-4c93f36e-ca41-46c6-8093-e67a7f48ccdd.png) | <img src="https://user-images.githubusercontent.com/103040116/221223795-39b4c75e-93f1-466f-a55a-b211d533fa57.png" width=60% height=60%> |
 | ![z4di8qhib5o1rdpv6nhi](https://user-images.githubusercontent.com/103040116/221223641-0bf783a9-25fc-476c-92b1-6dc358012a93.png) | <img src="https://user-images.githubusercontent.com/103040116/221223799-a76faf6d-510b-48a6-921d-9b923b12f354.png" width=60% height=60%> |
 | ![z4di8qhib5o1rdpv6nhi](https://user-images.githubusercontent.com/103040116/221223643-df3b26e5-39db-40de-a531-cb3be29fb883.png) | <img src="https://user-images.githubusercontent.com/103040116/221223803-a2d17a10-4d90-41d5-92ea-7d8baab05eb7.png" width=60% height=60%> |
+| ![2023-08-05_14 32 2232](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/b972828a-c213-48f3-a180-7c5066f7a183) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/9f2e96b2-6dfb-44a3-9cb7-89a3cfee7ecd" width=60% height=60%> |
+| ![ffds](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/0c298a23-3674-44bd-8a50-cf48c33a7c0e) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/4d5827e7-2d4b-41de-985d-b5e8cebafe02" width=60% height=60%> |
+| ![2023-08-05_14 32dsaf 53](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/c8901375-4063-4e28-8d1e-1c56718c889b) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/b14a75f4-44ad-483c-a11c-e227152008f7" width=60% height=60%> |
+| ![sdsafds](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/9cf3235c-ae04-4876-94c4-bc23744c9caf) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/2fc69c5e-46d8-4a8f-b90d-94db36778b2e" width=60% height=60%> |
+| ![2023-08fdsa-05_14 32 53](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/63e72b2e-9b23-4ca4-8651-92517069cd39) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/fac422f9-65bf-4738-89d9-8d75058af74c" width=60% height=60%> |
+
 
 
 
