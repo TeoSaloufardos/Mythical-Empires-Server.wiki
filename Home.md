@@ -32,4 +32,4 @@
 
 IP: play.mythical-empires.com
 
-Mythical Empires Server© 2018-2022
+Mythical Empires Server© 2018-2024
