@@ -37,8 +37,8 @@
 | ![2023-08-05_14 32dsaf 53](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/c8901375-4063-4e28-8d1e-1c56718c889b) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/b14a75f4-44ad-483c-a11c-e227152008f7" width=60% height=60%> |
 | ![sdsafds](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/9cf3235c-ae04-4876-94c4-bc23744c9caf) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/2fc69c5e-46d8-4a8f-b90d-94db36778b2e" width=60% height=60%> |
 | ![2023-08fdsa-05_14 32 53](https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/63e72b2e-9b23-4ca4-8651-92517069cd39) | <img src="https://github.com/TeoSaloufardos/Mythical-Empires-Server/assets/103040116/fac422f9-65bf-4738-89d9-8d75058af74c" width=60% height=60%> |
-
-
-
-
-
+| ![2023-08fdsa-05_14 32 53](https://github.com/user-attachments/assets/424f8f53-da18-40ae-a90a-e21e62587411) | <img src="https://github.com/user-attachments/assets/c7280d9b-9532-44bd-b5c8-ac04569fe4c0" width=60% height=60%> |
+| ![2023-08fdsa-05_14 32 53](https://github.com/user-attachments/assets/be71bdb9-7d33-4d7c-99a6-c48424a3a1dc) | <img src="https://github.com/user-attachments/assets/45a6b778-c771-416f-8158-f019a8042a5d" width=60% height=60%> |
+| ![2023-08fdsa-05_14 32 53](https://github.com/user-attachments/assets/617a53ee-56b5-40c8-beae-bae481e9b0ee) | <img src="https://github.com/user-attachments/assets/1896d990-5700-4f20-850a-0fc98311f98c" width=60% height=60%> |
+| ![2023-08fdsa-05_14 32 53](https://github.com/user-attachments/assets/f6c44aaf-39d8-4056-8710-c713e8a8fd02) | <img src="https://github.com/user-attachments/assets/76c92328-eb34-4bc3-bb9b-86feb3842836" width=60% height=60%> |
+| ![2023-08fdsa-05_14 32 53](https://github.com/user-attachments/assets/9dba443a-851c-4060-a428-7e7114bbc72b) | <img src="https://github.com/user-attachments/assets/244b4ce6-4370-4af7-a867-3ee3598ddb9d" width=60% height=60%> |
